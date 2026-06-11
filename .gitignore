@@ -1,0 +1,10 @@
+# Swift / SwiftPM build artifacts
+.build/
+.swiftpm/
+*.xcodeproj
+
+# Built app bundle (regenerate with ./make_app.sh)
+OKXTicker.app/
+
+# macOS
+.DS_Store
